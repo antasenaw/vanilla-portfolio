@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Iqbal Nugraha - Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Navigation Sidebar -->
+    <nav class="navbar">
+      <div class="navbar-inner">
+        <div class="profile-pic">
+          <img src="https://res.cloudinary.com/dua3t6udr/image/upload/v1763630781/HTML_xcqbba.svg" alt="Profile Picture">
+        </div>
+        <ul class="nav-items">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About me</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contacts" class="nav-link">Contacts</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <div class="page-wrapper">
+      <!-- Mobile Navbar -->
+      <nav class="mobile-navbar">
+        <div class="mobile-navbar-content">
+          <button class="menu-toggle" id="menuToggle">☰</button>
+          <ul class="mobile-nav-items" id="mobileNavItems">
+            <li><a href="#home" class="mobile-nav-link">Home</a></li>
+            <li><a href="#about" class="mobile-nav-link">About me</a></li>
+            <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+            <li><a href="#contacts" class="mobile-nav-link">Contacts</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section">
+          <div class="section-content">
+            <p class="greeting">Hi, i'm</p>
+            <h1 class="name">Muhammad Iqbal Nugraha</h1>
+            <p class="subtitle">Junior Full-Stack Developer who loves building web apps that work<br/>Setting up solid back-end logic and making the front-end look and feel great.</p>
+          </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+          <div class="section-content">
+            <h2 class="section-title">About me</h2>
+            <p class="about-text">I'm a Junior Full-Stack Developer who finds satisfaction in building web applications that truly work. I handle the whole process, from the database querying to the final user hydration.</p>
+            <p class="about-text">I usually build full-stack web apps using the Next.js ecosystem (using its serverless function aka API routes) or the reliable MERN Stack (React, Node.js/Express). My strong foundation in vanilla HTML, CSS, and JavaScript helps me at being able to utilize those modern stacks well. I prefer TypeScript as it lets me write cleaner, safer code, and use Tailwind CSS to make sure every UI is visually pleasing but also responsive. And finally, my data lives in MongoDB ready to connect everything together. For me, it's about making solutions that are high-quality and also a joy to use.</p>
+            
+            <h3 class="skills-title">Skills and Technologies</h3>
+            <ul class="tech-list" id="techList"></ul>
+          </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+          <div class="section-content">
+            <div class="projects-header">
+              <h2 class="section-title-projects">Projects</h2>
+              <a href="projects.html" class="view-all-btn">View all</a>
+            </div>
+            <ul class="projects-list" id="projectsList"></ul>
+          </div>
+        </section>
+
+        <!-- Contacts Section -->
+        <section id="contacts" class="section">
+          <div class="section-content">
+            <h2 class="section-title">Contacts</h2>
+            <p class="contact-text">Thank you for exploring my work. I am currently available for new projects and collaborations. If you're interested in discussing a potential opportunity, I'd love to hear from you. I aim to respond to all inquiries within 24 hours.</p>
+            <div class="contact-links" id="contactList"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

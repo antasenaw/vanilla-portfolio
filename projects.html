@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Projects - Muhammad Iqbal Nugraha</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Navigation Sidebar -->
+    <nav class="navbar">
+      <div class="navbar-inner">
+        <div class="profile-pic">
+          <a href="index.html">
+            <img src="https://res.cloudinary.com/dua3t6udr/image/upload/v1763630781/HTML_xcqbba.svg" alt="Profile Picture">
+          </a>
+        </div>
+        <ul class="nav-items">
+          <li><a href="index.html#home" class="nav-link">Home</a></li>
+          <li><a href="index.html#about" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link active">Projects</a></li>
+          <li><a href="index.html#contacts" class="nav-link">Contacts</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Mobile Navbar -->
+    <nav class="mobile-navbar">
+      <div class="mobile-navbar-content">
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <ul class="mobile-nav-items" id="mobileNavItems">
+          <li><a href="index.html#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="index.html#about" class="mobile-nav-link">About</a></li>
+          <li><a href="projects.html" class="mobile-nav-link active">Projects</a></li>
+          <li><a href="index.html#contacts" class="mobile-nav-link">Contacts</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <section class="section">
+        <div class="section-content">
+          <div class="projects-header">
+            <h1 class="section-title">All Projects</h1>
+            <a href="index.html#projects" class="view-all-btn">Go back</a>
+          </div>
+          <ul class="projects-list" id="projectsList"></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="projects-page.js"></script>
+</body>
+</html>
